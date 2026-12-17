@@ -1,0 +1,24 @@
+LidChest audio, version 1.5
+
+The wood bank uses two real field recordings under CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Funky_Audio — WOODFric_floor boards creaking slowly_Funky Audio_FASS.wav
+https://freesound.org/people/Funky_Audio/sounds/698824/
+Downloaded preview SHA-256 d66a7debf992a525fc57fa943b36417b0cfeaef7a48c509753a09e8b8f861b5f
+
+HECKFRICKER — Drawer Opening + Closing 1
+https://freesound.org/people/HECKFRICKER/sounds/803213/
+Downloaded preview SHA-256 8b4b03d472b67b97034549f25db65324cdc6350eb65d9c8eea1bf4e7dc2f6d5c
+
+Edited into 16 mono 24 kHz phrases. The app blends adjacent sections during sustained motion and varies pressure with speed. The drawer plays alone for resize.
+
+Break.wav uses a brief floorboard strain mixed with these additional CC0 1.0 recordings. Excerpts were filtered, slowed, layered and level-limited. No speech, microphone input or network access is used by LidChest.
+
+Bini_trns — few small branches snapping, close up, high frequency,H6.wav
+https://freesound.org/people/Bini_trns/sounds/354103/
+Preview SHA-256 561ea889f1b226d7de27a6744ec710118a7d12484611c513963def0e92ca0f0b
+
+derjuli — BreakingTwigs.wav
+https://freesound.org/people/derjuli/sounds/824111/
+Preview SHA-256 47b2d7936a9a0f9ad7a32e57eb2e391aba4c8cbd34992ec19d86c402daf3865b

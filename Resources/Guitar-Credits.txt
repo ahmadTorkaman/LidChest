@@ -1,0 +1,20 @@
+Fret Slide preset for LidChest 1.9
+
+Slides.pcm uses excerpts of real wound-string recordings by svurucu from Classical Guitar Noises.
+https://freesound.org/people/svurucu/packs/29986/
+Licensed under Creative Commons Attribution 3.0 Unported.
+https://creativecommons.org/licenses/by/3.0/
+The following sounds were trimmed, filtered, resampled with directional pitch curves, faded and level adjusted for short gestures. The edited slides retain the same license.
+
+S_NR_E_1to3.wav  https://freesound.org/people/svurucu/sounds/533708/
+S_NR_E_1to5.wav  https://freesound.org/people/svurucu/sounds/533706/
+S_NR_E_12to11.wav  https://freesound.org/people/svurucu/sounds/533714/
+S_NR_A_8to6.wav  https://freesound.org/people/svurucu/sounds/532590/
+S_NR_E_1to11.wav  https://freesound.org/people/svurucu/sounds/533710/
+S_NR_E_12to2.wav  https://freesound.org/people/svurucu/sounds/533713/
+S_NR_E_12to5.wav  https://freesound.org/people/svurucu/sounds/533712/
+
+Chord.wav uses a shortened, filtered and level-adjusted excerpt of the following CC0 recording.
+Acoustic Guitar D Major Chord Short by spitefuloctopus
+https://freesound.org/people/spitefuloctopus/sounds/315705/
+https://creativecommons.org/publicdomain/zero/1.0/

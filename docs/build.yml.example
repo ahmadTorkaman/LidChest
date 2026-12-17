@@ -1,0 +1,20 @@
+name: Build and test
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  macos:
+    runs-on: macos-26
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check toolchain
+        run: |
+          uname -m
+          xcrun --show-sdk-version
+      - name: Build, test and verify disk image
+        run: make package
+      - name: Verify packaged checksum
+        run: cd dist && shasum -a 256 -c SHA256SUMS

@@ -1,0 +1,30 @@
+LidChest 1.18.0
+https://github.com/ahmadTorkaman/LidChest
+
+Requirements
+Apple silicon MacBook, macOS 26 or later and a readable built-in lid
+angle sensor. Tested on an M4 Pro MacBook Pro. Support varies by model.
+
+Install
+1. If LidChest is running, choose … → Quit LidChest on its desktop panel.
+2. Drag LidChest to Applications. Eject this disk image.
+3. Open LidChest from Applications and reveal the desktop to see the panel.
+
+This build is ad hoc signed. It has no Developer ID signature or Apple
+notarization. macOS may block the downloaded app. For a local build from
+reviewable source, see the README in the repository above.
+
+Getting started
+Move your lid gently within its normal range. Try Wood or Fret Slide.
+Preview demonstrates the reveal without moving the hinge. Never force
+your lid to reach the snap or chord.
+
+Live perspective is optional and off by default. It uses Screen
+Recording for the built-in display. Frames stay in memory while the
+effect or Preview is active. The visual tilt does not move click targets.
+Window resize sounds use Accessibility. Request access through
+… → Enable Window Sounds… if you want them. Both permissions are optional.
+
+× hides the panel. Open the app again in Finder to bring the panel back.
+… → Quit LidChest stops all effects. To uninstall, quit and move
+LidChest.app to the Trash. See the README for settings and permissions.
